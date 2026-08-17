@@ -49,6 +49,8 @@ extern "C" {
 
 /* USER CODE END EM */
 
+void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
+
 /* Exported functions prototypes ---------------------------------------------*/
 void Error_Handler(void);
 
@@ -57,6 +59,34 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define INTB_TDC1_Pin GPIO_PIN_0
+#define INTB_TDC1_GPIO_Port GPIOC
+#define INTB_TDC2_Pin GPIO_PIN_1
+#define INTB_TDC2_GPIO_Port GPIOC
+#define TRIG_MON1_Pin GPIO_PIN_2
+#define TRIG_MON1_GPIO_Port GPIOC
+#define TRIG_MON2_Pin GPIO_PIN_3
+#define TRIG_MON2_GPIO_Port GPIOC
+#define TDC2_CS_Pin GPIO_PIN_3
+#define TDC2_CS_GPIO_Port GPIOA
+#define TDC1_CS_Pin GPIO_PIN_4
+#define TDC1_CS_GPIO_Port GPIOA
+#define CSB_TDC1_Pin GPIO_PIN_0
+#define CSB_TDC1_GPIO_Port GPIOB
+#define CSB_TDC2_Pin GPIO_PIN_1
+#define CSB_TDC2_GPIO_Port GPIOB
+#define CS_POT_Pin GPIO_PIN_2
+#define CS_POT_GPIO_Port GPIOB
+#define EN_TDC1_Pin GPIO_PIN_12
+#define EN_TDC1_GPIO_Port GPIOB
+#define EN_TDC2_Pin GPIO_PIN_13
+#define EN_TDC2_GPIO_Port GPIOB
+#define TDC_START_Pin GPIO_PIN_6
+#define TDC_START_GPIO_Port GPIOC
+#define TDC_CLOCK_Pin GPIO_PIN_8
+#define TDC_CLOCK_GPIO_Port GPIOA
+#define LASER_TRIG_Pin GPIO_PIN_9
+#define LASER_TRIG_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
 
