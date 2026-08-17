@@ -1,0 +1,76 @@
+# ============================================================
+# STM32CubeIDE / STM32CubeMX
+# ============================================================
+
+# Build directories
+Debug/
+Release/
+build/
+
+# Compiled output
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+
+# Object / dependency files
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+
+# Static/shared libraries
+*.a
+*.lib
+*.so
+
+# ============================================================
+# STM32CubeIDE / Eclipse generated files
+# ============================================================
+
+.metadata/
+.settings/
+
+# Eclipse temporary/cache files
+*.launch
+*.log
+
+# ============================================================
+# STM32CubeMX generated backup files
+# ============================================================
+
+*.ioc.bak
+*.bak
+*.tmp
+
+# ============================================================
+# OS generated files
+# ============================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux/editor temporary files
+*~
+*.swp
+*.swo
+
+# ============================================================
+# VS Code (optional)
+# ============================================================
+
+.vscode/
+
+# ============================================================
+# Miscellaneous
+# ============================================================
+
+*.tmp
+*.temp
